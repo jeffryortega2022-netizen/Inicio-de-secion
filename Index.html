@@ -1,0 +1,68 @@
+<!DOCTYOE html>
+<html>
+ <meta name="viewport"
+    content="width=device-width, initial-scale=1.0"/>
+    <head>
+     
+     <style>
+         input{
+         outline:none;
+         box-shadow:none;
+         border:none;
+     </style>
+        <title>
+            iniciar sesion
+        </title>
+    
+  </head>
+  <body style="background-color:#001f2e;">
+     <center> <br><h1 style="color:#006da3;font-family:monospace;">
+          INICIAR SESIÓN 
+      </h1></center>
+     <br><br> <h3 style="margin: 0 0 0 30px;color:white;">Email:</h5>
+     <br> <input "type="texto " placeholder=""style="background-color:#003a567b; border-radius:10px;margin:0 0 0 30px;width:
+     320px;height:35px;color:white;font-size:18px; font-weight:bold;padding:15px;"
+    <br> <br><br> <h3 style="margin: 0 0 0 30px;color:white;">Contraseña:</h5>
+  <br>  
+    
+    <div style="position: relative; width: 320px; margin-left:30px;">
+     
+       <input "type="password" id="password" placeholder=""style="
+ background-color:#003a567b; border-radius:10px;margin:0 0 0 3px;width:
+     320px;height:35px; color:white;font-size:18px; font-weight:bold;padding:15px;">
+     
+   
+   
+     <span onclick="mostrarOcultar()"
+     style="position:absolute;right:5px;top:8px;cursor:pointer;color:white; font-size:18px;">👁️</span>
+   </div>  
+   
+   <script>
+function mostrarOcultar() {
+  const input = document.getElementById("password");
+  if (input.type === "password") {
+    input.type = "text"; // mostrar contraseña
+  } else {
+    input.type = "password"; // ocultar contraseña
+  }
+}
+</script>
+   
+ <br> <br> <br> 
+     
+   <center>   <button style="width:
+     320px;height:40px; border-radius:10px;border:none;font-size:20px;font-weight:bold; background-color:#40e0ff;"
+     onclick="mostrarMensaje()">Entrar</button>
+      <div id="msg" style="display:none; background:#55acff3e; color:red; padding:10px; position:fixed; bottom:10px; right:10px;width:200px;">está contraseña es incorrecta, está contraseña es de el correo jeffryortega2022@gmail.com</div>
+
+<script>
+function mostrarMensaje() {
+  const msg = document.getElementById('msg');
+  msg.style.display = 'block';
+  setTimeout(() => msg.style.display = 'none', 2000);}
+  </script>
+     
+     </center>
+     
+  </body>
+</html>
